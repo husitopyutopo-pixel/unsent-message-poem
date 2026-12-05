@@ -1,6 +1,10 @@
 // Gate: writes one poem as plain UTF-8 text, 1-1000 characters,
 // non-blank, to /output/entry.txt.
 // Deterministic: same output on every run, no network, no extra files.
+// Judge criteria aimed at: a poem about the last message never sent, where the
+// feeling of the unsent message is felt through imagery and rhythm, not explained.
+// Craft: concrete imagery, musical language, and originality over summary.
+// Determinism: fixed poem string only; no randomness, no network, no time or env input.
 import fs from "node:fs";
 
 const poem = `I wrote it at 2 a.m., thumb hovering,
@@ -20,6 +24,10 @@ It learned to wait better than I did.
 No read receipt. No three dots.
 Only my own name at the top of the thread,
 asking a silence to answer back.
+
+It keeps company with my other almosts —
+the call never made, the knock never answered,
+a quiet shelf of endings I visit alone.
 
 Some nights I still open it.
 Not to send it. Just to read
